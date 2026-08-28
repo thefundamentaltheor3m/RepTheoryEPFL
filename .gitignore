@@ -303,3 +303,6 @@ TSWLatexianTemp*
 # DS Store for macOS
 
 .DS_Store
+
+## CI build directory (see the reusable workflow in Lecture-Notes-Template-2026)
+TeX_Outputs_CI/
